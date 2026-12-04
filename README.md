@@ -1,165 +1,183 @@
-# 👋 Hi, I'm Clyde
+<!-- ==================== HEADER ==================== -->
+<div align="center">
 
-🎓 **Information Security Student at PTIT** | 💻 Aspiring Software Developer | 🇻🇳 Vietnam
+C L Y D E
 
-I'm a student passionate about programming, software development, and building practical applications. I enjoy learning new technologies, solving problems, and turning ideas into functional projects.
+INFORMATION SECURITY STUDENT · DEVELOPER
 
-My current interests include web development, database systems, object-oriented programming, and software engineering.
+PTIT  ·  VIETNAM
 
----
+<br/>
 
-## 🙋 About Me
 
-- 🎓 Studying Information Security at Posts and Telecommunications Institute of Technology (PTIT).
-- 💻 Interested in software development and full-stack web technologies.
-- 🛠️ Learning by building practical applications and personal projects.
-- 📚 Improving my skills in programming, algorithms, and database design.
-- 🚀 Always exploring new technologies and challenging myself with more complex projects.
 
-## 🧰 Tech Stack
+<br/>
+</div>
 
-**Programming Languages**
+⸻
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+01 / PROFILE
 
-**Web Development**
+I’m Clyde, an Information Security student at the Posts and Telecommunications Institute of Technology (PTIT).
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+My work revolves around software development, problem-solving, and understanding how systems work.
 
-**Tools & Platforms**
+I build practical applications, experiment with technologies, and turn ideas into functional products.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Currently focused on programming, software engineering, database systems, and information security.
 
----
+⸻
 
-## 🚀 Featured Projects
+02 / TECHNICAL ARSENAL
 
-Projects are listed from relatively simple to more technically challenging.
+<div align="center">
 
-### 1. 🎓 PTIT Grade Tracker
+LANGUAGES
 
-A lightweight web application that helps students calculate and keep track of their academic grades.
+WEB TECHNOLOGIES
 
-**Highlights**
-- Calculate academic grades and performance.
-- Simplify grade tracking and calculations.
-- Responsive interface with dark mode.
+TOOLS & PLATFORMS
 
-**Tech Stack:** HTML, CSS, JavaScript
+</div>
 
-🔗 [Live Demo](https://icyr4zo.github.io/PTIT-Grade-Tracker/) · [Source Code](https://github.com/icyr4zo/PTIT-Grade-Tracker)
+⸻
 
----
+03 / SELECTED WORK
 
-### 2. 📚 English Vocab Trainer
+A collection of things I’ve designed, developed, and shipped.
 
-An interactive vocabulary-learning application designed to make studying English easier and more engaging.
+01. PTIT Grade Tracker
 
-**Highlights**
-- Learn vocabulary through interactive flashcards.
-- Practice with quizzes and review sessions.
-- Add, edit, delete, and organize vocabulary.
-- Import and export vocabulary using JSON files.
-- Dark mode interface.
+Academic Management · Web Application
 
-**Tech Stack:** HTML, CSS, JavaScript
+A lightweight application built to simplify academic grade calculations and performance tracking for PTIT students.
 
-🔗 [Source Code](https://github.com/icyr4zo/English-Vocab-Trainer)
+Key Features
 
----
+* Academic grade and performance calculations.
+* Simplified grade tracking.
+* Responsive interface with dark mode.
 
-### 3. 📖 LSD Helper — Vietnamese Communist Party History Quiz
+Built with: HTML CSS JavaScript
 
-A web-based quiz application developed to help PTIT students review Vietnamese Communist Party History through an interactive question bank.
+<div align="center">
+</div>
 
-**Highlights**
-- Question bank covering three chapters.
-- Individual chapter modes and mixed quiz mode.
-- Randomized questions and keyword search.
-- Wrong-answer review system.
-- Progress tracking and accuracy statistics.
-- Answer feedback with explanations.
+⸻
 
-**Tech Stack:** HTML, CSS, JavaScript, JSON
+02. English Vocab Trainer
 
-🔗 [Live Demo](https://icyr4zo.github.io/LSD-Helper/) · [Source Code](https://github.com/icyr4zo/LSD-Helper)
+Education · Interactive Learning
 
----
+An interactive vocabulary-learning application designed around flashcards, quizzes, and personalized vocabulary management.
 
-### 4. 🎮 XO Arena
+Key Features
 
-A desktop Tic-Tac-Toe game project built with web technologies and Electron.
+* Interactive vocabulary flashcards.
+* Quizzes and review sessions.
+* Add, edit, delete, and organize vocabulary.
+* JSON import and export.
+* Dark mode interface.
 
-**Highlights**
-- Interactive Tic-Tac-Toe gameplay.
-- Desktop application experience.
-- Combines web development with desktop application technologies.
+Built with: HTML CSS JavaScript
 
-**Tech Stack:** HTML, CSS, JavaScript, Electron
+<div align="center">
+</div>
 
-🔗 [Source Code](https://github.com/icyr4zo/X-O-Arena)
+⸻
 
----
+03. LSD Helper
 
-### 5. ⚽ FootballField — Football Pitch Management System
+Education · Quiz Platform
 
-A full-stack web application developed as a Database Systems course project at PTIT. The system supports the management of football pitch rentals and related business operations.
+A web-based question bank designed to help PTIT students review Vietnamese Communist Party History through structured quizzes and performance tracking.
 
-**Highlights**
-- Dashboard for business overview and statistics.
-- Customer and football pitch management.
-- Booking schedules with time-conflict validation.
-- Flexible hourly pricing management.
-- Additional services associated with bookings.
-- Invoice generation and payment management.
-- Discount, deposit, and loyalty point calculations.
-- SQL queries and relational database design.
-- Demo bank-transfer QR interface.
+Key Features
 
-**Tech Stack:** PHP, MySQL, HTML, CSS, JavaScript, PDO, XAMPP
+* Question bank covering three chapters.
+* Individual chapter and mixed quiz modes.
+* Randomized questions and keyword search.
+* Wrong-answer review system.
+* Progress tracking and accuracy statistics.
+* Answer feedback with explanations.
 
-🔗 [Source Code](https://github.com/icyr4zo/FootballField)
+Built with: HTML CSS JavaScript JSON
 
----
+<div align="center">
+</div>
 
-## 📖 Currently Learning
+⸻
 
-- Data Structures and Algorithms
-- Object-Oriented Programming with C++ and Java
-- Database Design and SQL Optimization
-- Backend and Full-Stack Web Development
-- Software Engineering and Application Architecture
+04. XO Arena
 
-## 📊 GitHub Stats
+Desktop Development · Game
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=icyr4zo&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=icyr4zo&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages" />
-</p>
+A desktop Tic-Tac-Toe application built with web technologies and Electron.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=icyr4zo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+Key Features
 
-## 📫 Connect With Me
+* Interactive Tic-Tac-Toe gameplay.
+* Standalone desktop application experience.
+* Web technologies integrated with Electron.
 
-- 💻 GitHub: [@icyr4zo](https://github.com/icyr4zo)
-- 📧 Email: kiet13062006@gmail.com
+Built with: HTML CSS JavaScript Electron
 
----
+<div align="center">
+</div>
 
-<p align="center">
-  <i>"Learning by building, improving through practice."</i>
-</p>
+⸻
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+05. FootballField
+
+Full-Stack Development · Database Systems
+
+A football pitch management system developed as a Database Systems course project at PTIT, supporting pitch rentals and related business operations.
+
+Key Features
+
+* Business overview dashboard and statistics.
+* Customer and football pitch management.
+* Booking schedules with time-conflict validation.
+* Flexible hourly pricing management.
+* Additional services associated with bookings.
+* Invoice generation and payment management.
+* Discount, deposit, and loyalty point calculations.
+* SQL queries and relational database design.
+* Demo bank-transfer QR interface.
+
+Built with: PHP MySQL HTML CSS JavaScript PDO XAMPP
+
+<div align="center">
+</div>
+
+⸻
+
+04 / CURRENT FOCUS
+
+Area	Focus
+Programming	Data Structures & Algorithms
+OOP	C++ & Java
+Databases	Database Design & SQL Optimization
+Development	Backend & Full-Stack Engineering
+Architecture	Software Engineering & Application Architecture
+
+⸻
+
+05 / GITHUB ACTIVITY
+
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=icyr4zo&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&ring_color=FFFFFF" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=icyr4zo&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=999999" alt="Most Used Languages" />
+<img width="75%" src="https://streak-stats.demolab.com?user=icyr4zo&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=777777" alt="GitHub Contribution Streak" />
+</div>
+
+⸻
+
+06 / CONTACT
+
+<div align="center">
+
+C L Y D E
+
+
+</div>
