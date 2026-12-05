@@ -83,6 +83,5 @@ PHP MySQL JavaScript
 
 ⸻
 
-END OF SHOWCASE
 
 </div>
