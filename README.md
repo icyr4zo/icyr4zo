@@ -2,9 +2,9 @@ A collection of browser-based multiple-choice practice tools for university cour
 
 ---
 
-## 📚 Practice Projects
+##  Practice Projects
 
-### 🖥️ HĐH Helper
+### HĐH Helper
 **Ôn tập Hệ điều hành**
 
 Ứng dụng trắc nghiệm giúp ôn tập ngân hàng câu hỏi Hệ điều hành.
@@ -22,7 +22,7 @@ A collection of browser-based multiple-choice practice tools for university cour
 
 ---
 
-### 🌙 LSD Helper
+### LSD Helper
 **Lịch sử Đảng Cộng sản Việt Nam**
 
 Công cụ luyện trắc nghiệm theo chương, hỗ trợ tự kiểm tra và củng cố kiến thức.
@@ -40,7 +40,7 @@ Công cụ luyện trắc nghiệm theo chương, hỗ trợ tự kiểm tra và
 
 ---
 
-### 🔐 FoIS
+### FoIS
 **Fundamentals of Information Security**
 
 Website luyện trắc nghiệm môn Cơ sở An toàn Thông tin.
