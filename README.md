@@ -16,8 +16,7 @@ A collection of browser-based multiple-choice practice tools for university cour
 \<tr>
 \<td width="33%" valign="top">
 
-\<h3 align="center">🖥️ HĐH Helper\</h3>
-\<p align="center">\<b>Ôn tập Hệ điều hành\</b>\</p>
+\<h3 align="center">🖥️ HĐH Helper\</h3> \<p align="center">\<b>Ôn tập Hệ điều hành\</b>\</p>
 
 Ứng dụng trắc nghiệm giúp ôn tập ngân hàng câu hỏi Hệ điều hành.
 
@@ -46,17 +45,11 @@ Công cụ luyện trắc nghiệm theo chương, giúp hệ thống hóa kiến
 - Giải thích đáp án ngay sau mỗi câu.
 - Lưu câu sai, thống kê tiến độ và độ chính xác.
 
-\<p align="center">
-\<a href="[https://icyr4zo.github.io/LSD-Helper/](https://icyr4zo.github.io/LSD-Helper/)">\<b>Live Demo\</b>\</a> ·
-\<a href="[https://github.com/icyr4zo/LSD-Helper](https://github.com/icyr4zo/LSD-Helper)">\<b>Source Code\</b>\</a>
-\</p>
-\<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
+\<p align="center"> \<a href="[https://icyr4zo.github.io/LSD-Helper/](https://icyr4zo.github.io/LSD-Helper/)">\<b>Live Demo\</b>\</a> · \<a href="[https://github.com/icyr4zo/LSD-Helper](https://github.com/icyr4zo/LSD-Helper)">\<b>Source Code\</b>\</a> \</p> \<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
 
-\</td>
-\<td width="33%" valign="top">
+\</td> \<td width="33%" valign="top">
 
-\<h3 align="center">🔐 FoIS\</h3>
-\<p align="center">\<b>Fundamentals of Information Security\</b>\</p>
+\<h3 align="center">🔐 FoIS\</h3> \<p align="center">\<b>Fundamentals of Information Security\</b>\</p>
 
 Website luyện trắc nghiệm môn Cơ sở An toàn Thông tin với giao diện terminal xanh lá.
 
