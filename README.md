@@ -1,87 +1,81 @@
- <div align="center">
+&#x20;\<div align="center">
 
-SELECTED PROJECTS
+# ICYR4ZO
 
-2026   /   ICYR4ZO
+**STUDY • PRACTICE • IMPROVE**
 
-</div>
-<br/>
-<table>
-<tr>
-<td width="50%" align="center">
+A collection of browser-based multiple-choice practice tools for university courses.
 
-PTIT Grade Tracker
+\</div>
 
-<a href="https://icyr4zo.github.io/PTIT-Grade-Tracker/">
-<img src="https://image.thum.io/get/width/900/crop/600/https://icyr4zo.github.io/PTIT-Grade-Tracker/" width="100%">
-</a>
+---
 
-Live Demo  ·  Source Code
+## 📚 Practice Projects
 
-JavaScript HTML CSS
+\<table>
+\<tr>
+\<td width="33%" valign="top">
 
-</td>
-<td width="50%" align="center">
+\<h3 align="center">🖥️ HĐH Helper\</h3>
+\<p align="center">\<b>Ôn tập Hệ điều hành\</b>\</p>
 
-English Vocab Trainer
+Ứng dụng trắc nghiệm giúp ôn tập ngân hàng câu hỏi Hệ điều hành.
 
-<a href="https://github.com/icyr4zo/English-Vocab-Trainer">
-<img src="https://opengraph.githubassets.com/1/icyr4zo/English-Vocab-Trainer" width="100%">
-</a>
+- Lọc câu hỏi theo mức điểm.
+- Tùy chọn số lượng và trộn câu.
+- Hiển thị đáp án, giải thích sau khi chọn.
+- Tự lưu câu sai và hỗ trợ ôn tập lại.
+- Tìm kiếm, chuyển câu nhanh và giao diện responsive.
 
-Source Code
+\<p align="center">
+\<a href="[https://github.com/icyr4zo/HDH-Helper](https://github.com/icyr4zo/HDH-Helper)">\<b>Source Code\</b>\</a>
+\</p>
+\<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
 
-JavaScript HTML CSS
+\</td>
+\<td width="33%" valign="top">
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
+\<h3 align="center">🌙 LSD Helper\</h3>
+\<p align="center">\<b>Lịch sử Đảng Cộng sản Việt Nam\</b>\</p>
 
-LSD Helper
+Công cụ luyện trắc nghiệm theo chương, giúp hệ thống hóa kiến thức và tự kiểm tra.
 
-<a href="https://icyr4zo.github.io/LSD-Helper/">
-<img src="https://image.thum.io/get/width/900/crop/600/https://icyr4zo.github.io/LSD-Helper/" width="100%">
-</a>
+- Ôn tập 3 chương hoặc Mix Mode.
+- Tùy chọn số lượng câu hỏi.
+- Trộn câu hỏi và tìm kiếm từ khóa.
+- Giải thích đáp án ngay sau mỗi câu.
+- Lưu câu sai, thống kê tiến độ và độ chính xác.
 
-Live Demo  ·  Source Code
+\<p align="center">
+\<a href="[https://icyr4zo.github.io/LSD-Helper/](https://icyr4zo.github.io/LSD-Helper/)">\<b>Live Demo\</b>\</a> ·
+\<a href="[https://github.com/icyr4zo/LSD-Helper](https://github.com/icyr4zo/LSD-Helper)">\<b>Source Code\</b>\</a>
+\</p>
+\<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
 
-JavaScript HTML CSS
+\</td>
+\<td width="33%" valign="top">
 
-</td>
-<td width="50%" align="center">
+\<h3 align="center">🔐 FoIS\</h3>
+\<p align="center">\<b>Fundamentals of Information Security\</b>\</p>
 
-XO Arena
+Website luyện trắc nghiệm môn Cơ sở An toàn Thông tin với giao diện terminal xanh lá.
 
-<a href="https://github.com/icyr4zo/X-O-Arena">
-<img src="https://opengraph.githubassets.com/1/icyr4zo/X-O-Arena" width="100%">
-</a>
+- Ôn tập 5 chương hoặc chế độ tổng hợp.
+- Chọn câu từ danh sách và tìm kiếm.
+- Theo dõi câu đúng, sai và chưa trả lời.
+- Lưu câu sai để luyện tập lại.
+- Hỗ trợ phím tắt và giao diện điện thoại.
 
-Source Code
+\<p align="center"> \<a href="[https://github.com/icyr4zo/FoIS](https://github.com/icyr4zo/FoIS)">\<b>Source Code\</b>\</a> \</p> \<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
 
-JavaScript Electron
+\</td> \</tr> \</table>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+---
 
-FootballField
+\<div align="center">
 
-<a href="https://github.com/icyr4zo/FootballField">
-<img src="https://opengraph.githubassets.com/1/icyr4zo/FootballField" width="75%">
-</a>
+**Built by [@icyr4zo](https://github.com/icyr4zo)**
 
-Source Code
+*Learning through practice, one question at a time.*
 
-PHP MySQL JavaScript
-
-</td>
-</tr>
-</table>
-<div align="center">
-
-⸻
-
-
-</div>
+\</div>
