@@ -1,22 +1,15 @@
-
-
-\<div align="center">
-
 # ICYR4ZO
 
 **STUDY • PRACTICE • IMPROVE**
 
 A collection of browser-based multiple-choice practice tools for university courses.
 
-\</div>
-
 ---
 
 ## 📚 Practice Projects
 
-\<table> \<tr> \<td width="33%" valign="top">
-
-\<h3 align="center">🖥️ HĐH Helper\</h3> \<p align="center">\<b>Ôn tập Hệ điều hành\</b>\</p>
+### 🖥️ HĐH Helper
+**Ôn tập Hệ điều hành**
 
 Ứng dụng trắc nghiệm giúp ôn tập ngân hàng câu hỏi Hệ điều hành.
 
@@ -27,13 +20,14 @@ A collection of browser-based multiple-choice practice tools for university cour
 - Lưu câu sai để ôn tập lại.
 - Tìm kiếm câu hỏi và hỗ trợ phím tắt.
 
-\<p align="center"> \<a href="[https://github.com/icyr4zo/HDH-Helper](https://github.com/icyr4zo/HDH-Helper)">\<b>Source Code\</b>\</a> \</p>
+🔗 [Source Code](https://github.com/icyr4zo/HDH-Helper)
 
-\<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
+**Tech Stack:** HTML · CSS · JavaScript · JSON
 
-\</td> \<td width="33%" valign="top">
+---
 
-\<h3 align="center">🌙 LSD Helper\</h3> \<p align="center">\<b>Lịch sử Đảng Cộng sản Việt Nam\</b>\</p>
+### 🌙 LSD Helper
+**Lịch sử Đảng Cộng sản Việt Nam**
 
 Công cụ luyện trắc nghiệm theo chương, hỗ trợ tự kiểm tra và củng cố kiến thức.
 
@@ -44,13 +38,14 @@ Công cụ luyện trắc nghiệm theo chương, hỗ trợ tự kiểm tra và
 - Lưu câu sai để luyện tập lại.
 - Thống kê tiến độ và độ chính xác.
 
-\<p align="center"> \<a href="[https://icyr4zo.github.io/LSD-Helper/](https://icyr4zo.github.io/LSD-Helper/)">\<b>Live Demo\</b>\</a> · \<a href="[https://github.com/icyr4zo/LSD-Helper](https://github.com/icyr4zo/LSD-Helper)">\<b>Source Code\</b>\</a> \</p>
+🔗 [Live Demo](https://icyr4zo.github.io/LSD-Helper/) · [Source Code](https://github.com/icyr4zo/LSD-Helper)
 
-\<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
+**Tech Stack:** HTML · CSS · JavaScript · JSON
 
-\</td> \<td width="33%" valign="top">
+---
 
-\<h3 align="center">🔐 FoIS\</h3> \<p align="center">\<b>Fundamentals of Information Security\</b>\</p>
+### 🔐 FoIS
+**Fundamentals of Information Security**
 
 Website luyện trắc nghiệm môn Cơ sở An toàn Thông tin.
 
@@ -61,20 +56,14 @@ Website luyện trắc nghiệm môn Cơ sở An toàn Thông tin.
 - Lưu câu sai để ôn tập lại.
 - Hỗ trợ phím tắt và giao diện điện thoại.
 
-\<p align="center"> \<a href="[https://github.com/icyr4zo/FoIS](https://github.com/icyr4zo/FoIS)">\<b>Source Code\</b>\</a> \</p>
+🔗 [Source Code](https://github.com/icyr4zo/FoIS)
 
-\<p align="center">\<sub>HTML · CSS · JavaScript · JSON\</sub>\</p>
-
-\</td>
-\</tr>
-\</table>
+**Tech Stack:** HTML · CSS · JavaScript · JSON
 
 ---
 
-\<div align="center">
-
-**Built by [@icyr4zo](https://github.com/icyr4zo)**
-
-*Learning through practice, one question at a time.*
-
-\</div>
+<p align="center">
+  <b>Built by <a href="https://github.com/icyr4zo">@icyr4zo</a></b>
+  <br>
+  <i>Learning through practice, one question at a time.</i>
+</p>
