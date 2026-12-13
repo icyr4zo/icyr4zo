@@ -1,7 +1,3 @@
-# ICYR4ZO
-
-**STUDY • PRACTICE • IMPROVE**
-
 A collection of browser-based multiple-choice practice tools for university courses.
 
 ---
@@ -65,5 +61,4 @@ Website luyện trắc nghiệm môn Cơ sở An toàn Thông tin.
 <p align="center">
   <b>Built by <a href="https://github.com/icyr4zo">@icyr4zo</a></b>
   <br>
-  <i>Learning through practice, one question at a time.</i>
 </p>
